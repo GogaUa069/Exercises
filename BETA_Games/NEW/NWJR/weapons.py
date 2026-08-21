@@ -58,20 +58,20 @@ class Shotgun(Weapon):
         self.rounds = rounds
 
 
-SCARL =     AssaultRifle(team=HECU,  name="SCAR-L CQC",  mf=FN,            rounds=30)
-M16A4 =     AssaultRifle(team=HECU,  name="M16A4",       mf=Colt_FN,       rounds=30)
-G36C =      AssaultRifle(team=HECU,  name="G36C",        mf=H_K,           rounds=30)
-HK416 =     AssaultRifle(team=SWAT,  name="HK416 D10RS", mf=H_K,           rounds=30)
-DDM4V7 =    AssaultRifle(team=SWAT,  name="DDM4 V7",     mf=DanielDefense, rounds=32)
-MCXVirtus = AssaultRifle(team=SWAT,  name="MCX Virtus",  mf=SIG,           rounds=30)
+SCARL =        AssaultRifle(team=HECU,  name="SCAR-L CQC",  mf=FN,            rounds=30)
+M16A4 =        AssaultRifle(team=HECU,  name="M16A4",       mf=Colt_FN,       rounds=30)
+G36C =         AssaultRifle(team=HECU,  name="G36C",        mf=H_K,           rounds=30)
+HK416 =        AssaultRifle(team=SWAT,  name="HK416 D10RS", mf=H_K,           rounds=30)
+DDM4V7 =       AssaultRifle(team=SWAT,  name="DDM4 V7",     mf=DanielDefense, rounds=32)
+MCXVirtus =    AssaultRifle(team=SWAT,  name="MCX Virtus",  mf=SIG,           rounds=30)
 
 
-M9A3 =        Pistol(team=HECU, name="M9A3",                  mf=Beretta, rounds=17)
-DesertEagle = Pistol(team=HECU, name="Desert Eagle Mark XIX", mf=IWI,     rounds=7)
-FSMk2 =       Pistol(team=HECU, name="Five-SeveN Mk2",        mf=FN,      rounds=20)
-P226 =        Pistol(team=SWAT, name="P226",                  mf=SIG,     rounds=20)
-Glock17 =     Pistol(team=SWAT, name="Glock 17 Gen5",         mf=Glock,   rounds=17)
-USPCompact =  Pistol(team=SWAT, name="USP Compact",           mf=H_K,     rounds=13)
+M9A3 =         Pistol(team=HECU, name="M9A3",                  mf=Beretta, rounds=17)
+DesertEagle =  Pistol(team=HECU, name="Desert Eagle Mark XIX", mf=IWI,     rounds=7)
+FSMk2 =        Pistol(team=HECU, name="Five-SeveN Mk2",        mf=FN,      rounds=20)
+P226 =         Pistol(team=SWAT, name="P226",                  mf=SIG,     rounds=20)
+Glock17 =      Pistol(team=SWAT, name="Glock 17 Gen5",         mf=Glock,   rounds=17)
+USPCompact =   Pistol(team=SWAT, name="USP Compact",           mf=H_K,     rounds=13)
 
 
 USMC =         Knife(team=HECU, name="USMC Fighting Knife", mf=KA_BAR)
@@ -82,26 +82,26 @@ SealPupElite = Knife(team=SWAT, name="Seal Pup Elite",      mf=SOG)
 Commander =    Knife(team=SWAT, name="Commander",           mf=Emerson)
 
 
-M61 = Grenade(team=HECU, name="M61 Fragmentation Grenade", mf=USA)
-M18 = Grenade(team=HECU, name="AN/M18 Smoke Grenade",      mf=USA)
-MK2 = Grenade(team=HECU, name="MK2 Fragmentation Grenade", mf=USA)
-M67 = Grenade(team=SWAT, name="M67 Fragmentation Grenade", mf=USA)
-M84 = Grenade(team=SWAT, name="M84 Stun Grenade",          mf=USA)
-M26 = Grenade(team=SWAT, name="M26 Fragmentation Grenade", mf=USA)
+M61 =          Grenade(team=HECU, name="M61 Fragmentation Grenade", mf=USA)
+M18 =          Grenade(team=HECU, name="AN/M18 Smoke Grenade",      mf=USA)
+MK2 =          Grenade(team=HECU, name="MK2 Fragmentation Grenade", mf=USA)
+M67 =          Grenade(team=SWAT, name="M67 Fragmentation Grenade", mf=USA)
+M84 =          Grenade(team=SWAT, name="M84 Stun Grenade",          mf=USA)
+M26 =          Grenade(team=SWAT, name="M26 Fragmentation Grenade", mf=USA)
 
 
-M134 = Heavy(team=HECU, name="M134 Minigun",    mf=GE,  rounds=3000)
-NSV =  Heavy(team=HECU, name="NSV 12.7mm HMG",  mf=NSV, rounds=150)
-M2HB = Heavy(team=SWAT, name="Browning M2HB",   mf=USA, rounds=100)
-DShK = Heavy(team=SWAT, name="DShK 12.7mm HMG", mf=DS,  rounds=50)
+M134 =         Heavy(team=HECU, name="M134 Minigun",    mf=GE,  rounds=3000)
+NSV =          Heavy(team=HECU, name="NSV 12.7mm HMG",  mf=NSV, rounds=150)
+M2HB =         Heavy(team=SWAT, name="Browning M2HB",   mf=USA, rounds=100)
+DShK =         Heavy(team=SWAT, name="DShK 12.7mm HMG", mf=DS,  rounds=50)
 
 
-M72 =    Launcher(team=HECU, name="M72 LAW",                     mf=Nammo,    rounds=1, single_use=True)
-FGM148 = Launcher(team=HECU, name="FGM-148 Javelin",             mf=Raytheon, rounds=1)
-M4 =     Launcher(team=HECU, name="Carl Gustaf M4",              mf=SBD,      rounds=1)
-AT4 =    Launcher(team=SWAT, name="AT4",                         mf=SBD,      rounds=84)
-M320 =   Launcher(team=SWAT, name="M320 Grenade Launcher",       mf=H_K,      rounds=1)
-Mk19 =   Launcher(team=SWAT, name="Mk19 Mod 3 Grenade Launcher", mf=GD,       rounds=48)
+M72 =          Launcher(team=HECU, name="M72 LAW",                     mf=Nammo,    rounds=1, single_use=True)
+FGM148 =       Launcher(team=HECU, name="FGM-148 Javelin",             mf=Raytheon, rounds=1)
+M4 =           Launcher(team=HECU, name="Carl Gustaf M4",              mf=SBD,      rounds=1)
+AT4 =          Launcher(team=SWAT, name="AT4",                         mf=SBD,      rounds=84)
+M320 =         Launcher(team=SWAT, name="M320 Grenade Launcher",       mf=H_K,      rounds=1)
+Mk19 =         Launcher(team=SWAT, name="Mk19 Mod 3 Grenade Launcher", mf=GD,       rounds=48)
 
 
 M40A1 =        SniperRifle(team=HECU, name="M40A1",         mf=Remington, rounds=5)
