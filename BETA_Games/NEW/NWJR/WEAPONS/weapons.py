@@ -1,6 +1,6 @@
 from BETA_Games.NEW.NWJR.teams import *
 from BETA_Games.NEW.NWJR.WEAPONS.weapon_manufacturer import *
-from BETA_Games.NEW.NWJR.WEAPONS.Rounds import *
+from BETA_Games.NEW.NWJR.WEAPONS.rounds import *
 
 
 class Weapon:
