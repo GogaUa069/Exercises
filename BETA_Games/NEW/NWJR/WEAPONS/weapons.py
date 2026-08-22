@@ -105,12 +105,12 @@ M2HB =         Heavy(team=SWAT, name="Browning M2HB",   mf=USA, price=12000, rou
 DShK =         Heavy(team=SWAT, name="DShK 12.7mm HMG", mf=DS,  price=15000, rounds=50,   magazines=1, caliber=twelve_point_seven)
 
 
-M72 =          Launcher(team=HECU, name="M72 LAW",                     mf=Nammo,    price=3000,   rounds=1,  magazines=1, caliber=sixty_six_HEAT)
-FGM148 =       Launcher(team=HECU, name="FGM-148 Javelin",             mf=Raytheon, price=125000, rounds=1,  magazines=2, caliber=one_two_seven)
-M4 =           Launcher(team=HECU, name="Carl Gustaf M4",              mf=SBD,      price=25000,  rounds=1,  magazines=6, caliber=eight_four_HEAT)
-AT4 =          Launcher(team=SWAT, name="AT4",                         mf=SBD,      price=2000,   rounds=84, magazines=1, caliber=eight_four_HEAT)
+M72 =          Launcher(team=HECU, name="M72 LAW",                     mf=Nammo,    price=3000,   rounds=1,  magazines=1,  caliber=sixty_six_HEAT)
+FGM148 =       Launcher(team=HECU, name="FGM-148 Javelin",             mf=Raytheon, price=125000, rounds=1,  magazines=2,  caliber=one_two_seven)
+M4 =           Launcher(team=HECU, name="Carl Gustaf M4",              mf=SBD,      price=25000,  rounds=1,  magazines=6,  caliber=eight_four_HEAT)
+AT4 =          Launcher(team=SWAT, name="AT4",                         mf=SBD,      price=2000,   rounds=1,  magazines=1,  caliber=eight_four_HEAT)
 M320 =         Launcher(team=SWAT, name="M320 Grenade Launcher",       mf=H_K,      price=4000,   rounds=1,  magazines=12, caliber=LV)
-Mk19 =         Launcher(team=SWAT, name="Mk19 Mod 3 Grenade Launcher", mf=GD,       price=20000,  rounds=48, magazines=4, caliber=HV)
+Mk19 =         Launcher(team=SWAT, name="Mk19 Mod 3 Grenade Launcher", mf=GD,       price=20000,  rounds=48, magazines=4,  caliber=HV)
 
 
 SPAS12 =       Shotgun(team=HECU, name="SPAS-12",           mf=Franchi,    price=2000, rounds=8,  shot_radius=0.3, caliber=twelve_ga)
@@ -133,5 +133,5 @@ M61 =          Grenade(team=HECU, name="M61 Fragmentation Grenade", mf=USA, pric
 M18 =          Grenade(team=HECU, name="AN/M18 Smoke Grenade",      mf=USA, price=45, reach=0.4, max_distance=30)
 MK2 =          Grenade(team=HECU, name="MK2 Fragmentation Grenade", mf=USA, price=60, reach=0.4, max_distance=30)
 M67 =          Grenade(team=SWAT, name="M67 Fragmentation Grenade", mf=USA, price=60, reach=0.4, max_distance=40)
-M84 =          Grenade(team=SWAT, name="M84 Stun Grenade",          mf=USA, price=45, reach=0.4, max_distance=35)
-M26 =          Grenade(team=SWAT, name="M26 Fragmentation Grenade", mf=USA, price=60, reach=0.4, max_distance=45)
+M84 =          Grenade(team=SWAT, name="M84 Stun Grenade",          mf=USA, price=45, reach=0.4, max_distance=40)
+M26 =          Grenade(team=SWAT, name="M26 Fragmentation Grenade", mf=USA, price=60, reach=0.4, max_distance=40)
