@@ -68,70 +68,70 @@ class Knife(Weapon):
 
 
 class Grenade(Weapon):
-    def __init__(self, team, name, mf, price, reach, distance, amount=3):
+    def __init__(self, team, name, mf, price, reach, max_distance, max_amount=3):
         super().__init__(category="grenade", team=team, name=name, manufacturer=mf, price=price)
         self.reach = reach
-        self.distance = distance
-        self.amount = amount
+        self.max_distance = max_distance
+        self.max_amount = max_amount
 
 
-SCARL =        AssaultRifle(team=HECU,  name="SCAR-L CQC",             mf=FN,            price=..., rounds=30,   magazines=..., caliber=NATO_ar)
-M16A4 =        AssaultRifle(team=HECU,  name="M16A4",                  mf=Colt_FN,       price=..., rounds=30,   magazines=..., caliber=NATO_ar)
-G36C =         AssaultRifle(team=HECU,  name="G36C",                   mf=H_K,           price=..., rounds=30,   magazines=..., caliber=NATO_ar)
-HK416 =        AssaultRifle(team=SWAT,  name="HK416 D10RS",            mf=H_K,           price=..., rounds=30,   magazines=..., caliber=NATO_ar)
-DDM4V7 =       AssaultRifle(team=SWAT,  name="DDM4 V7",                mf=DanielDefense, price=..., rounds=32,   magazines=..., caliber=NATO_ar)
-MCXVirtus =    AssaultRifle(team=SWAT,  name="MCX Virtus",             mf=SIG,           price=..., rounds=30,   magazines=..., caliber=NATO_ar)
+SCARL =        AssaultRifle(team=HECU, name="SCAR-L CQC",  mf=FN,            price=2500, rounds=30, magazines=7, caliber=NATO_ar)
+M16A4 =        AssaultRifle(team=HECU, name="M16A4",       mf=Colt_FN,       price=1000, rounds=30, magazines=7, caliber=NATO_ar)
+G36C =         AssaultRifle(team=HECU, name="G36C",        mf=H_K,           price=1500, rounds=30, magazines=7, caliber=NATO_ar)
+HK416 =        AssaultRifle(team=SWAT, name="HK416 D10RS", mf=H_K,           price=3000, rounds=30, magazines=7, caliber=NATO_ar)
+DDM4V7 =       AssaultRifle(team=SWAT, name="DDM4 V7",     mf=DanielDefense, price=2000, rounds=32, magazines=7, caliber=NATO_ar)
+MCXVirtus =    AssaultRifle(team=SWAT, name="MCX Virtus",  mf=SIG,           price=2500, rounds=30, magazines=7, caliber=NATO_ar)
 
 
-M9A3 =         Pistol(team=HECU,        name="M9A3",                          mf=Beretta,       price=..., rounds=17,   magazines=..., caliber=parabellum)
-DesertEagle =  Pistol(team=HECU,        name="Desert Eagle Mark XIX",         mf=IWI,           price=..., rounds=7,    magazines=..., caliber=action_express)
-FSMk2 =        Pistol(team=HECU,        name="Five-SeveN Mk2",                mf=FN,            price=..., rounds=20,   magazines=..., caliber=five_seven_twenty_eight_mm)
-P226 =         Pistol(team=SWAT,        name="P226",                          mf=SIG,           price=..., rounds=20,   magazines=..., caliber=parabellum)
-Glock17 =      Pistol(team=SWAT,        name="Glock 17 Gen5",                 mf=Glock,         price=..., rounds=17,   magazines=..., caliber=parabellum)
-USPCompact =   Pistol(team=SWAT,        name="USP Compact",                   mf=H_K,           price=..., rounds=13,   magazines=..., caliber=parabellum)
+M9A3 =         Pistol(team=HECU, name="M9A3",                  mf=Beretta, price=600,  rounds=17, magazines=3, caliber=parabellum)
+DesertEagle =  Pistol(team=HECU, name="Desert Eagle Mark XIX", mf=IWI,     price=1500, rounds=7,  magazines=3, caliber=action_express)
+FSMk2 =        Pistol(team=HECU, name="Five-SeveN Mk2",        mf=FN,      price=1200, rounds=20, magazines=3, caliber=five_seven_twenty_eight_mm)
+P226 =         Pistol(team=SWAT, name="P226",                  mf=SIG,     price=900,  rounds=20, magazines=3, caliber=parabellum)
+Glock17 =      Pistol(team=SWAT, name="Glock 17 Gen5",         mf=Glock,   price=600,  rounds=17, magazines=3, caliber=parabellum)
+USPCompact =   Pistol(team=SWAT, name="USP Compact",           mf=H_K,     price=900,  rounds=13, magazines=3, caliber=parabellum)
 
 
-M40A1 =        SniperRifle(team=HECU,   name="M40A1",                    mf=Remington,     price=..., rounds=5,    magazines=..., caliber=...)
-Hecate2 =      SniperRifle(team=HECU,   name="Hecate II",                mf=PGM,           price=..., rounds=7,    magazines=..., caliber=...)
-Scout =        SniperRifle(team=HECU,   name="Scout",                    mf=Steyr,         price=..., rounds=10,   magazines=..., caliber=...)
-Remington700 = SniperRifle(team=SWAT,   name="Remington 700",            mf=Remington,     price=..., rounds=5,    magazines=..., caliber=...)
-AXMC =         SniperRifle(team=SWAT,   name="AXMC",                     mf=AI,            price=..., rounds=10,   magazines=..., caliber=...)
-MRAD =         SniperRifle(team=SWAT,   name="MRAD",                     mf=BF,            price=..., rounds=10,   magazines=..., caliber=...)
+M40A1 =        SniperRifle(team=HECU, name="M40A1",         mf=Remington, price=5000,  rounds=5,  magazines=5, caliber=seven_point_six_two)
+Hecate2 =      SniperRifle(team=HECU, name="Hecate II",     mf=PGM,       price=12000, rounds=7,  magazines=5, caliber=fifty_BMG)
+Scout =        SniperRifle(team=HECU, name="Scout",         mf=Steyr,     price=2000,  rounds=10, magazines=5, caliber=seven_point_six_two)
+Remington700 = SniperRifle(team=SWAT, name="Remington 700", mf=Remington, price=1000,  rounds=5,  magazines=5, caliber=seven_point_six_two)
+AXMC =         SniperRifle(team=SWAT, name="AXMC",          mf=AI,        price=9000,  rounds=10, magazines=5, caliber=seven_point_six_two)
+MRAD =         SniperRifle(team=SWAT, name="MRAD",          mf=BF,        price=7000,  rounds=10, magazines=5, caliber=seven_point_six_two)
 
 
-M134 =         Heavy(team=HECU,         name="M134 Minigun",                   mf=GE,            price=..., rounds=3000, magazines=..., caliber=seven_point_six_two)
-NSV =          Heavy(team=HECU,         name="NSV 12.7mm HMG",                 mf=NSV,           price=..., rounds=150,  magazines=..., caliber=twelve_point_seven)
-M2HB =         Heavy(team=SWAT,         name="Browning M2HB",                  mf=USA,           price=..., rounds=100,  magazines=..., caliber=fifty_BMG)
-DShK =         Heavy(team=SWAT,         name="DShK 12.7mm HMG",                mf=DS,            price=..., rounds=50,   magazines=..., caliber=twelve_point_seven)
+M134 =         Heavy(team=HECU, name="M134 Minigun",    mf=GE,  price=60000, rounds=3000, magazines=1, caliber=seven_point_six_two)
+NSV =          Heavy(team=HECU, name="NSV 12.7mm HMG",  mf=NSV, price=20000, rounds=150,  magazines=1, caliber=twelve_point_seven)
+M2HB =         Heavy(team=SWAT, name="Browning M2HB",   mf=USA, price=12000, rounds=100,  magazines=1, caliber=fifty_BMG)
+DShK =         Heavy(team=SWAT, name="DShK 12.7mm HMG", mf=DS,  price=15000, rounds=50,   magazines=1, caliber=twelve_point_seven)
 
 
-M72 =          Launcher(team=HECU,    name="M72 LAW",                     mf=Nammo,         price=..., rounds=1,    magazines=..., caliber=...)
-FGM148 =       Launcher(team=HECU,    name="FGM-148 Javelin",             mf=Raytheon,      price=..., rounds=1,    magazines=..., caliber=...)
-M4 =           Launcher(team=HECU,    name="Carl Gustaf M4",              mf=SBD,           price=..., rounds=1,    magazines=..., caliber=...)
-AT4 =          Launcher(team=SWAT,    name="AT4",                         mf=SBD,           price=..., rounds=84,   magazines=..., caliber=...)
-M320 =         Launcher(team=SWAT,    name="M320 Grenade Launcher",       mf=H_K,           price=..., rounds=1,    magazines=..., caliber=...)
-Mk19 =         Launcher(team=SWAT,    name="Mk19 Mod 3 Grenade Launcher", mf=GD,            price=..., rounds=48,   magazines=..., caliber=...)
+M72 =          Launcher(team=HECU, name="M72 LAW",                     mf=Nammo,    price=3000,   rounds=1,  magazines=1, caliber=sixty_six_HEAT)
+FGM148 =       Launcher(team=HECU, name="FGM-148 Javelin",             mf=Raytheon, price=125000, rounds=1,  magazines=2, caliber=one_two_seven)
+M4 =           Launcher(team=HECU, name="Carl Gustaf M4",              mf=SBD,      price=25000,  rounds=1,  magazines=6, caliber=eight_four_HEAT)
+AT4 =          Launcher(team=SWAT, name="AT4",                         mf=SBD,      price=2000,   rounds=84, magazines=1, caliber=eight_four_HEAT)
+M320 =         Launcher(team=SWAT, name="M320 Grenade Launcher",       mf=H_K,      price=4000,   rounds=1,  magazines=12, caliber=LV)
+Mk19 =         Launcher(team=SWAT, name="Mk19 Mod 3 Grenade Launcher", mf=GD,       price=20000,  rounds=48, magazines=4, caliber=HV)
 
 
-SPAS12 =       Shotgun(team=HECU,  name="SPAS-12",                      mf=Franchi,       price=..., rounds=8,  shot_radius=..., caliber=...)
-SXP =          Shotgun(team=HECU,  name="SXP Defender",                 mf=Winchester,    price=..., rounds=8,  shot_radius=..., caliber=...)
-Mossberg590 =  Shotgun(team=HECU,  name="590A1",                        mf=Mossberg,      price=..., rounds=9,  shot_radius=..., caliber=...)
-M4Super90 =    Shotgun(team=SWAT,  name="M4 Super 90",                  mf=Benelli,       price=..., rounds=6,  shot_radius=..., caliber=...)
-A300Patrol =   Shotgun(team=SWAT,  name="A300 Patrol",                  mf=Beretta,       price=..., rounds=8,  shot_radius=..., caliber=...)
-Remington870 = Shotgun(team=SWAT,  name="870 Police Magnum",            mf=Remington,     price=..., rounds=12, shot_radius=..., caliber=...)
+SPAS12 =       Shotgun(team=HECU, name="SPAS-12",           mf=Franchi,    price=2000, rounds=8,  shot_radius=0.3, caliber=twelve_ga)
+SXP =          Shotgun(team=HECU, name="SXP Defender",      mf=Winchester, price=400,  rounds=8,  shot_radius=0.3, caliber=twelve_ga)
+Mossberg590 =  Shotgun(team=HECU, name="590A1",             mf=Mossberg,   price=700,  rounds=9,  shot_radius=0.3, caliber=twelve_ga)
+M4Super90 =    Shotgun(team=SWAT, name="M4 Super 90",       mf=Benelli,    price=2000, rounds=6,  shot_radius=0.3, caliber=twelve_ga)
+A300Patrol =   Shotgun(team=SWAT, name="A300 Patrol",       mf=Beretta,    price=1000, rounds=8,  shot_radius=0.3, caliber=twelve_ga)
+Remington870 = Shotgun(team=SWAT, name="870 Police Magnum", mf=Remington,  price=600,  rounds=12, shot_radius=0.3, caliber=twelve_ga)
 
 
-USMC =         Knife(team=HECU,   name="USMC Fighting Knife",            mf=KA_BAR,        price=..., reach=...)
-M9Bayonet =    Knife(team=HECU,   name="M9 Bayonet",                     mf=Ontario,       price=..., reach=...)
-RAT7 =         Knife(team=HECU,   name="RAT-7",                          mf=Ontario,       price=..., reach=...)
-LMF2 =         Knife(team=SWAT,   name="LMF II infantry",                mf=Gerber,        price=..., reach=...)
-SealPupElite = Knife(team=SWAT,   name="Seal Pup Elite",                 mf=SOG,           price=..., reach=...)
-Commander =    Knife(team=SWAT,   name="Commander",                      mf=Emerson,       price=..., reach=...)
+USMC =         Knife(team=HECU, name="USMC Fighting Knife", mf=KA_BAR,  price=100, reach=0.4)
+M9Bayonet =    Knife(team=HECU, name="M9 Bayonet",          mf=Ontario, price=200, reach=0.4)
+RAT7 =         Knife(team=HECU, name="RAT-7",               mf=Ontario, price=150, reach=0.4)
+LMF2 =         Knife(team=SWAT, name="LMF II infantry",     mf=Gerber,  price=150, reach=0.3)
+SealPupElite = Knife(team=SWAT, name="Seal Pup Elite",      mf=SOG,     price=100, reach=0.4)
+Commander =    Knife(team=SWAT, name="Commander",           mf=Emerson, price=150, reach=0.4)
 
 
-M61 =          Grenade(team=HECU, name="M61 Fragmentation Grenade",    mf=USA,           price=..., reach=..., distance=...)
-M18 =          Grenade(team=HECU, name="AN/M18 Smoke Grenade",         mf=USA,           price=..., reach=..., distance=...)
-MK2 =          Grenade(team=HECU, name="MK2 Fragmentation Grenade",    mf=USA,           price=..., reach=..., distance=...)
-M67 =          Grenade(team=SWAT, name="M67 Fragmentation Grenade",    mf=USA,           price=..., reach=..., distance=...)
-M84 =          Grenade(team=SWAT, name="M84 Stun Grenade",             mf=USA,           price=..., reach=..., distance=...)
-M26 =          Grenade(team=SWAT, name="M26 Fragmentation Grenade",    mf=USA,           price=..., reach=..., distance=...)
+M61 =          Grenade(team=HECU, name="M61 Fragmentation Grenade", mf=USA, price=60, reach=0.4, max_distance=35)
+M18 =          Grenade(team=HECU, name="AN/M18 Smoke Grenade",      mf=USA, price=45, reach=0.4, max_distance=30)
+MK2 =          Grenade(team=HECU, name="MK2 Fragmentation Grenade", mf=USA, price=60, reach=0.4, max_distance=30)
+M67 =          Grenade(team=SWAT, name="M67 Fragmentation Grenade", mf=USA, price=60, reach=0.4, max_distance=40)
+M84 =          Grenade(team=SWAT, name="M84 Stun Grenade",          mf=USA, price=45, reach=0.4, max_distance=35)
+M26 =          Grenade(team=SWAT, name="M26 Fragmentation Grenade", mf=USA, price=60, reach=0.4, max_distance=45)
