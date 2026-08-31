@@ -1,0 +1,237 @@
+counter: 31
+1:
+  marbles:
+  - blue
+  - pink
+  bet: blue
+  winner: blue
+2:
+  marbles:
+  - orange
+  - green
+  - blue
+  - pink
+  bet: blue
+  winner: orange
+3:
+  marbles:
+  - red
+  - green
+  - blue
+  - pink
+  bet: blue
+  winner: pink
+4:
+  marbles:
+  - red
+  - blue
+  bet: blue
+  winner: red
+5:
+  marbles:
+  - blue
+  - pink
+  bet: blue
+  winner: blue
+6:
+  marbles:
+  - red
+  - green
+  - black
+  - rainbow
+  bet: black
+  winner: green
+7:
+  marbles:
+  - green
+  - black
+  bet: black
+  winner: green
+8:
+  marbles:
+  - orange
+  - green
+  bet: green
+  winner: green
+9:
+  marbles:
+  - blue
+  - pink
+  bet: blue
+  winner: blue
+10:
+  marbles:
+  - yellow
+  - green
+  - blue
+  - pink
+  bet: blue
+  winner: yellow
+11:
+  marbles:
+  - orange
+  - green
+  bet: green
+  winner: green
+12:
+  marbles:
+  - red
+  - blue
+  - pink
+  - black
+  - golden
+  bet: blue
+  winner: pink
+13:
+  marbles:
+  - red
+  - silver
+  - golden
+  - rainbow
+  bet: red
+  winner: golden
+14:
+  marbles:
+  - orange
+  - blue
+  - pink
+  - black
+  - rainbow
+  bet: blue
+  winner: orange
+15:
+  marbles:
+  - orange
+  - blue
+  - black
+  - silver
+  bet: blue
+  winner: black
+16:
+  marbles:
+  - red
+  - green
+  - pink
+  bet: green
+  winner: green
+17:
+  marbles:
+  - red
+  - orange
+  - green
+  - blue
+  - pink
+  bet: blue
+  winner: pink
+18:
+  marbles:
+  - green
+  - pink
+  - black
+  bet: black
+  winner: black
+19:
+  marbles:
+  - green
+  - blue
+  - pink
+  - rainbow
+  bet: blue
+  winner: blue
+20:
+  marbles:
+  - black
+  - silver
+  bet: black
+  winner: DRAW
+21:
+  marbles:
+  - green
+  - blue
+  - pink
+  - rainbow
+  bet: blue
+  winner: rainbow
+22:
+  marbles:
+  - red
+  - green
+  - blue
+  - pink
+  bet: blue
+  winner: blue
+23:
+  marbles:
+  - orange
+  - blue
+  - pink
+  - black
+  - rainbow
+  bet: blue
+  winner: orange
+24:
+  marbles:
+  - blue
+  - black
+  - golden
+  - rainbow
+  bet: blue
+  winner: rainbow
+25:
+  marbles:
+  - blue
+  - pink
+  - silver
+  - golden
+  bet: blue
+  winner: pink
+26:
+  marbles:
+  - orange
+  - green
+  - silver
+  - golden
+  - rainbow
+  bet: green
+  winner: green
+27:
+  marbles:
+  - orange
+  - green
+  - pink
+  - golden
+  bet: green
+  winner: pink
+28:
+  marbles:
+  - red
+  - blue
+  - silver
+  - rainbow
+  bet: blue
+  winner: red
+29:
+  marbles:
+  - orange
+  - green
+  - black
+  - golden
+  bet: black
+  winner: black
+30:
+  marbles:
+  - orange
+  - green
+  - blue
+  - rainbow
+  bet: blue
+  winner: green
+31:
+  marbles:
+  - orange
+  - green
+  - silver
+  - golden
+  - rainbow
+  bet: green
+  winner: green
